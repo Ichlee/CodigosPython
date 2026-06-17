@@ -216,3 +216,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignorar todas as planilhas do Excel
+*.xlsx
+*.xls
+
+# Ignorar todos os relatórios em PDF
+*.pdf
+
+# Ignorar imagens e fotos
+*.png
+*.jpg
+*.jpeg
+
+
